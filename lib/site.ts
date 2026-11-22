@@ -50,8 +50,8 @@ export const u14Tryouts = {
 } as const;
 
 export const u14Training = [
-  { day: "Monday", time: "5 to 6:30pm" },
-  { day: "Wednesday", time: "5 to 6:30pm" },
+  { day: "Monday", time: "5 to 7pm" },
+  { day: "Day 2, tentative", time: "5 to 7pm" },
 ] as const;
 
 export const coaches = [

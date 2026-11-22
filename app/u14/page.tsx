@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
-import { ClinicCta } from "@/components/clinic-cta";
 import {
   clubName,
-  paymentsEmail,
   sectionEyebrowClass,
   sectionTitleClass,
   siteUrl,
   u14Training,
-  u14TryoutFormUrl,
   u14Tryouts,
 } from "@/lib/site";
 
@@ -139,57 +136,6 @@ export default function U14Page() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="bg-white px-6 py-24 md:py-28">
-        <div className="mx-auto max-w-[520px]">
-          <article className="rounded-3xl bg-cream px-8 py-11">
-            <p className={sectionEyebrowClass}>Required</p>
-            <h2 className="mt-2 text-[32px] font-bold tracking-[-0.03em] text-ink sm:text-[40px]">
-              Tryouts
-            </h2>
-            <dl className="mt-8 space-y-4 text-[17px]">
-              <div>
-                <dt className="font-semibold text-ink">When</dt>
-                <dd className="mt-1 text-ink/55">
-                  {u14Tryouts.day} {u14Tryouts.dates}
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Time</dt>
-                <dd className="mt-1 text-ink/55">{u14Tryouts.time}</dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Where</dt>
-                <dd className="mt-1 text-ink/55">
-                  {u14Tryouts.location}
-                  <br />
-                  {u14Tryouts.address}
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Who</dt>
-                <dd className="mt-1 text-ink/55">{u14Tryouts.ages}</dd>
-              </div>
-            </dl>
-            <p className="mt-8 text-[17px] leading-7 break-words text-ink/55">
-              Tryout fee {u14Tryouts.fee} to{" "}
-              <a
-                href={`mailto:${paymentsEmail}`}
-                className="break-all font-semibold text-ink"
-              >
-                {paymentsEmail}
-              </a>
-              . Put the athlete&apos;s name in the e-transfer notes.
-              Registration is required.
-            </p>
-            <div className="mt-8">
-              <ClinicCta href={u14TryoutFormUrl} external>
-                Fill the tryout form
-              </ClinicCta>
-            </div>
-          </article>
         </div>
       </section>
     </main>

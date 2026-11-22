@@ -1,17 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
-import { ClinicCta } from "@/components/clinic-cta";
 import {
   clinic,
-  clinicRegisterUrl,
   clubName,
   coaches,
-  paymentsEmail,
   sectionEyebrowClass,
   sectionTitleClass,
   siteUrl,
-  tryoutFormUrl,
   tryouts,
 } from "@/lib/site";
 
@@ -22,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const trainingDays = [
-  { day: "Monday", time: "6 to 9pm" },
+  { day: "Monday", time: "7 to 9pm" },
   { day: "Wednesday", time: "7 to 9pm" },
   { day: "Thursday", time: "7 to 9pm" },
 ] as const;
@@ -148,93 +143,6 @@ export default function U16Page() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="bg-white px-6 py-24 md:py-28">
-        <div className="mx-auto grid max-w-[980px] gap-4 md:grid-cols-2">
-          <article className="rounded-3xl bg-cream px-8 py-11">
-            <p className={sectionEyebrowClass}>Required</p>
-            <h2 className="mt-2 text-[32px] font-bold tracking-[-0.03em] text-ink sm:text-[40px]">
-              Tryouts
-            </h2>
-            <dl className="mt-8 space-y-4 text-[17px]">
-              <div>
-                <dt className="font-semibold text-ink">When</dt>
-                <dd className="mt-1 text-ink/55">
-                  {tryouts.day} {tryouts.dates}
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Time</dt>
-                <dd className="mt-1 text-ink/55">{tryouts.time}</dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Where</dt>
-                <dd className="mt-1 text-ink/55">
-                  {tryouts.location}
-                  <br />
-                  {tryouts.address}
-                </dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Who</dt>
-                <dd className="mt-1 text-ink/55">{tryouts.ages}</dd>
-              </div>
-            </dl>
-            <p className="mt-8 text-[17px] leading-7 break-words text-ink/55">
-              Tryout fee {tryouts.fee} to{" "}
-              <a
-                href={`mailto:${paymentsEmail}`}
-                className="break-all font-semibold text-ink"
-              >
-                {paymentsEmail}
-              </a>
-              . Put the athlete&apos;s name in the e-transfer notes.
-              Registration is required.
-            </p>
-            <div className="mt-8">
-              <ClinicCta href={tryoutFormUrl} external>
-                Fill the tryout form
-              </ClinicCta>
-            </div>
-          </article>
-
-          <article className="rounded-3xl bg-cream px-8 py-11">
-            <p className={sectionEyebrowClass}>Open now</p>
-            <h2 className="mt-2 text-[32px] font-bold tracking-[-0.03em] text-ink sm:text-[40px]">
-              Club prep clinic
-            </h2>
-            <p className="mt-4 text-[17px] leading-7 text-ink/55">
-              Coach-led skill work and scrimmage with other club athletes
-              before tryouts. U15 and U16 welcome.
-            </p>
-            <dl className="mt-8 space-y-4 text-[17px]">
-              <div>
-                <dt className="font-semibold text-ink">When</dt>
-                <dd className="mt-1 text-ink/55">{clinic.dates}</dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Time</dt>
-                <dd className="mt-1 text-ink/55">{clinic.time}</dd>
-              </div>
-              <div>
-                <dt className="font-semibold text-ink">Where</dt>
-                <dd className="mt-1 text-ink/55">{clinic.location}</dd>
-              </div>
-            </dl>
-            <div className="mt-8">
-              <ClinicCta href={clinicRegisterUrl} external>
-                Register
-              </ClinicCta>
-            </div>
-            <Link
-              href="/clinic"
-              className="mt-4 inline-block text-[15px] font-semibold text-ink/45 transition-colors hover:text-ink"
-            >
-              Clinic details
-            </Link>
-          </article>
         </div>
       </section>
     </main>
