@@ -40,13 +40,13 @@ export const metadata: Metadata = {
     siteName: clubName,
     locale: "en_CA",
     type: "website",
-    images: [{ url: "/snv-logo.png", width: 1024, height: 1024 }],
+    images: [{ url: "/supernova-social.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: clubName,
     description: "U16 club team. 2027 club season. South Surrey, BC.",
-    images: ["/snv-logo.png"],
+    images: ["/supernova-social.png"],
   },
 };
 

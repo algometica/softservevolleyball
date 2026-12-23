@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { InstagramIcon } from "@/components/instagram-icon";
-import { instagramUrl, navLinks } from "@/lib/site";
+import { clubName, instagramUrl, navLinks } from "@/lib/site";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -44,17 +44,16 @@ export function SiteHeader() {
       }`}
     >
       <nav className="mx-auto flex h-12 max-w-[980px] items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="flex min-w-0 items-center gap-2">
+        <Link href="/" className="flex shrink-0 items-center">
           <Image
-            src="/snv-mark.png"
-            alt=""
-            width={28}
-            height={28}
-            className="h-7 w-7 shrink-0 object-contain"
+            src={onDark ? "/supernova-logo-light.png" : "/supernova-logo.png"}
+            alt={clubName}
+            width={1049}
+            height={264}
+            sizes="143px"
+            loading="eager"
+            className="h-9 w-auto"
           />
-          <span className="hidden font-semibold tracking-tight sm:inline">
-            Super Nova
-          </span>
         </Link>
         <ul className="hidden items-center gap-7 md:flex">
           <li>

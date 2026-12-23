@@ -59,7 +59,7 @@ body {
 .hero-stage {
   pointer-events: none;
   position: absolute;
-  inset: -8%;
+  inset: -90% -10%;
 }
 
 .hero-glow {

@@ -8,8 +8,8 @@ export function JsonLd() {
     alternateName: ["Super Nova Volleyball Club", "Super Nova", "SNV"],
     url: siteUrl,
     email: clubEmail,
-    logo: `${siteUrl}/snv-logo.png`,
-    image: `${siteUrl}/snv-logo.png`,
+    logo: `${siteUrl}/supernova-logo.png`,
+    image: `${siteUrl}/supernova-logo.png`,
     sport: "Volleyball",
     areaServed: {
       "@type": "AdministrativeArea",
