@@ -4,8 +4,8 @@ export const clubName = "Super Nova Volleyball Club";
 export const siteUrl = "https://supernovavolleyballclub.ca";
 export const instagramUrl = "https://www.instagram.com/supernovavolleyballclub";
 export const clinicRegisterUrl = "https://forms.gle/JkUCnTrKQBxZBiRd7";
-export const tryoutFormUrl = "https://forms.gle/h6WPFHts9xxopxDAA";
-export const u14TryoutFormUrl = "https://forms.gle/gqwQiNfp4yujXH749";
+export const u16TravelApplicationUrl =
+  "https://docs.google.com/forms/d/e/1FAIpQLSerw0g4LulEazrQE5N_OnfiFcGQc26CWKx6wUiwB_Rmt3tKAw/viewform";
 
 export const sectionTitleClass =
   "text-[40px] font-bold tracking-[-0.04em] sm:text-[56px]";
@@ -13,7 +13,7 @@ export const sectionEyebrowClass =
   "text-[17px] font-semibold tracking-tight text-pink";
 
 export const navLinks = [
-  { href: "/#tryouts", label: "Tryouts" },
+  { href: "/#apply", label: "Apply" },
   { href: "/#team", label: "Team" },
   { href: "/#coaches", label: "Coaches" },
   { href: "/#season", label: "Season" },

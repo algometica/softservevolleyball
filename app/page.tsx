@@ -8,8 +8,7 @@ import {
   coaches,
   sectionEyebrowClass,
   sectionTitleClass,
-  tryoutFormUrl,
-  u14TryoutFormUrl,
+  u16TravelApplicationUrl,
 } from "@/lib/site";
 
 const pillars = [
@@ -25,11 +24,6 @@ const pillars = [
     title: "Travel",
     copy: "High-exposure competition to test athletes at the highest level.",
   },
-] as const;
-
-const tryoutActions = [
-  { label: "U14 tryout", href: u14TryoutFormUrl },
-  { label: "U16 tryout", href: tryoutFormUrl },
 ] as const;
 
 const teamCards = [
@@ -50,27 +44,19 @@ export default function Home() {
     <main id="top">
       <Hero />
 
-      <section id="tryouts" className="bg-ink px-6 py-24 md:py-28">
-        <div className="mx-auto max-w-[980px]">
-          <p className={`text-center ${sectionEyebrowClass}`}>2026/2027</p>
-          <h2 className={`mt-2 text-center text-white ${sectionTitleClass}`}>
-            Club tryouts
+      <section id="apply" className="bg-ink px-6 py-24 md:py-28">
+        <div className="mx-auto max-w-[980px] text-center">
+          <p className={sectionEyebrowClass}>2026/2027</p>
+          <h2 className={`mt-2 text-white ${sectionTitleClass}`}>
+            U16 travel team
           </h2>
-          <p className="mx-auto mt-5 max-w-md text-center text-[19px] leading-7 text-white/55">
-            Register for the age group. Dates, gym, and payment are on the form
-            and the team page.
+          <p className="mx-auto mt-5 max-w-md text-[19px] leading-7 text-white/55">
+            Applications for the 2026/2027 season.
           </p>
-          <div className="mx-auto mt-10 flex max-w-md flex-col gap-3 sm:max-w-none sm:flex-row sm:justify-center">
-            {tryoutActions.map((action) => (
-              <ClinicCta
-                key={action.label}
-                href={action.href}
-                external
-                className="w-full sm:w-auto"
-              >
-                {action.label}
-              </ClinicCta>
-            ))}
+          <div className="mt-10">
+            <ClinicCta href={u16TravelApplicationUrl} external>
+              Apply now
+            </ClinicCta>
           </div>
         </div>
       </section>

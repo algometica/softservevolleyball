@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ClinicCta } from "@/components/clinic-cta";
-import { clubName, sectionEyebrowClass, tryoutFormUrl } from "@/lib/site";
+import { clubName, sectionEyebrowClass, u16TravelApplicationUrl } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -22,8 +22,8 @@ export function Hero() {
             Developing youth for athletic performance.
           </p>
           <div className="hero-line hero-line-5 mt-8">
-            <ClinicCta href={tryoutFormUrl} external>
-              U16 tryout
+            <ClinicCta href={u16TravelApplicationUrl} external>
+              U16 travel team application
             </ClinicCta>
           </div>
         </div>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { ClinicCta } from "@/components/clinic-cta";
 import {
   clinic,
   clubName,
@@ -8,6 +9,7 @@ import {
   sectionTitleClass,
   siteUrl,
   tryouts,
+  u16TravelApplicationUrl,
 } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -117,6 +119,11 @@ export default function U16Page() {
             athletes to opportunities, refine their skills and elevate their
             athletic ceiling.
           </p>
+          <div className="mt-10">
+            <ClinicCta href={u16TravelApplicationUrl} external>
+              U16 travel team application
+            </ClinicCta>
+          </div>
         </div>
       </section>
 
